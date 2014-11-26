@@ -51,7 +51,7 @@ It typically looks like:
 ## Raising bugs
 
 - When raising a bug to another member one **MUST** mark as assignee the person responsible for the respective feature
-- If more than the half sprint is passed, the bug **MUST NOT **be scheduled for the current sprint. Reschedule for a next sprint.
+- If more than the half sprint is passed, the bug **MUST NOT** be scheduled for the current sprint. Reschedule for a next sprint.
 - The bug report **MUST** consist of the follow **three** simple statements. Steps to reproduce; Expected result; Actual result;
 - The bug **MUST** be verified by the author of the task, when the assignee marks the task as closed.
 
