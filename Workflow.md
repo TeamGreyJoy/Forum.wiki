@@ -48,8 +48,21 @@ It typically looks like:
 6. git commit -m "#x - ...."
 7. git push origin master
 
+## Raising bugs
+
+- When raising a bug to another member one **MUST** mark as assignee the person responsible for the respective feature
+- If more than the half sprint is passed, the bug **MUST NOT **be scheduled for the current sprint. Reschedule for a next sprint.
+- The bug report **MUST** consist of the follow **three** simple statements. Steps to reproduce; Expected result; Actual result;
+- The bug **MUST** be verified by the author of the task, when the assignee marks the task as closed.
 
 
+**In few words a simple task workflow is:**
+
+**Sprint starts -> Tasks are planned -> Tasks are created -> A task is assigned -> A work for the task starts -> Working copy update (pull) -> The work has finished -> A commit is made referencing the task id -> Task is closed**
+
+----
+
+**A bug is raised -> The bug is scheduled -> Assigned -> Work starts -> Pull -> Finish -> Commit (task id) -> Close -> Verify -> Either comment with "Verified" or reopen if it is still bugged**
 
 
 
