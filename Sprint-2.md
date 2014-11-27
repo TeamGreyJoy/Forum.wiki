@@ -11,3 +11,5 @@ Sprint 2 mainly will be directed at the additional relations around questions an
 
 ## Period
 28.11.2014 00:00:00 -> 29.11.2014 23:59:59
+SOLVED #17
+    -everyone who enters the site will be automatically assigned to guest role.When he starts writing an answer he will have a field to fill for author name or live it empty. A guest role pointer will be assigned to the answer.
