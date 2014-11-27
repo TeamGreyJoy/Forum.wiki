@@ -38,11 +38,12 @@ The mini template engine consists of two parts - **HTML templates and JS logic.*
 - Go to client scripts folder and create a js module named "**Answers.js**"
 - Go to core scripts folder, open **App.js** and add '**Answers**' in **__clientModules** array
 - Go **back** to **Answers.js** and upon click on **id=renderAnswers **contact the Parse API Answers resource ( https://api.parse.com/1/classes/Answers ) with GET request via **Ajax.call()**. On success load the "**answers**" template via **Template.load()**. On success take the response from the API, iterate over it, create as much div's are needed and append the "**answerText**" value for each iteration to the div with class "**answer**". The code might look like:
+- Object or JSON string as parameters to be sent through the request should be passed before the callback. In our example we don't need any, so we send an empty object.
 
 ``` haxe
 $(document).ready(function() {
     $("#renderAnswers").click(function() {
-        Ajax.call("https://api.parse.com/1/classes/Answers", "GET", function(data) {
+        Ajax.call("https://api.parse.com/1/classes/Answers", "GET", {}, function(data) {
             Template.load("question", function() {
                 for (var i = 0; i < data.results.length; i++) {
                     var el = $(".answer").last();
