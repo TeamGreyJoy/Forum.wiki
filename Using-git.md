@@ -65,8 +65,12 @@ Once git is installed, check if it works by writting "git" in the terminal.
 
 If you want to override your local files with the files from remote.
 
-Pulls everything from the remote repository without merging or doing anything.                                1. git fetch --all
+Pulls everything from the remote repository without merging or doing anything.
+
+1. git fetch --all
 
 Overrides your local repository with pulled from repository, any non committed changes
 are lost.  
+
 2. git reset --hard origin/master
+
