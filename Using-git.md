@@ -60,17 +60,3 @@ Once git is installed, check if it works by writting "git" in the terminal.
 **Revoking changes of a local file in order to avoid conflicts:**
 
 1. git checkout path/to/file/filename
-
-### **Special Cases**
-
-If you want to override your local files with the files from remote.
-
-**Pull everything from the remote repository without merging or doing anything:**
-
-1. git fetch --all
-
-**Override your local repository with pulled from repository, any non committed changes**
-**are lost: ** 
-
-2. git reset --hard origin/master
-
